@@ -1,4 +1,5 @@
 #!/bin/bash
+# Fixed typo in comments
 # Simple Interest Calculator
 # Input:
 # p, principal amount
